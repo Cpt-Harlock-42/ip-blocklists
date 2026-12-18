@@ -1,0 +1,6 @@
+# unifi-c2-v4.txt
+# Generated 2026-12-18 19:08 UTC by blocklist-aggregator 1.0
+# Entries: 1
+# Sources: feodo-recommended
+# Contains data from abuse.ch Feodo Tracker (https://feodotracker.abuse.ch/)
+50.16.16.211
