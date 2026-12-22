@@ -1,6 +1,6 @@
 # unifi-c2-intel-v4.txt
-# Generated 2026-12-21 21:00 UTC by blocknumm 1.2
-# Entries: 195
+# Generated 2026-12-22 21:00 UTC by blocknumm 1.2
+# Entries: 194
 # Sources: c2intel-verified-30d
 # Adapted from C2IntelFeeds by drb-ra (https://github.com/drb-ra/C2IntelFeeds), verified C2 IPs, 30-day window; IPs extracted, filtered and reformatted
 # License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), non-commercial, share-alike
@@ -40,7 +40,6 @@
 39.96.78.162
 42.51.37.74
 43.106.94.1
-43.136.92.170
 43.136.175.43
 43.142.104.184
 43.163.242.241
@@ -56,6 +55,7 @@
 47.86.184.71
 47.92.212.48
 47.95.201.24
+47.99.93.43
 47.101.51.235
 47.105.36.109
 47.108.25.113
@@ -88,7 +88,6 @@
 82.156.240.211
 82.158.89.27
 82.158.89.75
-84.200.193.199
 85.11.167.63
 85.175.101.203
 85.189.41.157
@@ -101,7 +100,6 @@
 101.200.72.6
 101.200.96.137
 101.201.104.208
-103.151.40.87
 106.12.61.28
 106.75.7.239
 107.170.76.91
@@ -145,6 +143,7 @@
 139.224.67.151
 141.98.11.205
 146.70.79.61
+146.190.98.251
 149.104.27.46
 149.104.166.188/31
 149.104.166.190
